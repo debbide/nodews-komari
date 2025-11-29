@@ -12,8 +12,8 @@ const UUID = process.env.UUID || '5efabea4-f6d4-91fd-b8f0-17e004c89c60';
 // ============================================
 // === KOMARI 配置 (替换原哪吒配置) ===
 // ============================================
-const KOMARI_ENDPOINT = process.env.KOMARI_ENDPOINT || 'https://km.bcbc.pp.ua';  // Komari 服务器地址 (完整URL，如: https://km.example.com)
-const KOMARI_TOKEN = process.env.KOMARI_TOKEN || 'BrEEuqLZiX3Q8vFoyjTHjc';        // Komari 认证令牌
+const KOMARI_ENDPOINT = process.env.KOMARI_ENDPOINT || '';  // Komari 服务器地址 (完整URL，如: https://km.example.com)
+const KOMARI_TOKEN = process.env.KOMARI_TOKEN || '';        // Komari 认证令牌
 const DOMAIN = process.env.DOMAIN || '1234.abc.com';        // 填写项目域名或已反代的域名，不带前缀，建议填已反代的域名
 const AUTO_ACCESS = process.env.AUTO_ACCESS || false;      // 是否开启自动访问保活,false为关闭,true为开启,需同时填写DOMAIN变量
 const WSPATH = process.env.WSPATH || UUID.slice(0, 8);     // 节点路径，默认获取uuid前8位
